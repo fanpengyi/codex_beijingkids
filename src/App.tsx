@@ -76,7 +76,13 @@ function SourceList({ sources }: { sources: SourceLink[] }) {
   );
 }
 
-function StatusBadge({ status, label }: Pick<DistrictProfile, 'status' | 'statusLabel'>) {
+function StatusBadge({
+  status,
+  label,
+}: {
+  status: DistrictProfile['status'];
+  label: DistrictProfile['statusLabel'];
+}) {
   return <span className={`status-badge ${status}`}>{label}</span>;
 }
 
